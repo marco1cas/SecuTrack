@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|c:\\users\\barack obama\\downloads\\secutrack\\secutrack\\forms\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|solutionrelative:secutrack\\forms\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|c:\\users\\barack obama\\downloads\\secutrack\\secutrack\\forms\\formvulnerabilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|solutionrelative:secutrack\\forms\\formvulnerabilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|c:\\users\\barack obama\\downloads\\secutrack\\secutrack\\forms\\formregistrobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|solutionrelative:secutrack\\forms\\formregistrobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|c:\\users\\barack obama\\downloads\\secutrack\\secutrack\\forms\\formleccioncierre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|solutionrelative:secutrack\\forms\\formleccioncierre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|c:\\users\\barack obama\\downloads\\secutrack\\secutrack\\forms\\formevidencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB007643-E340-8B03-B6B9-4AC166776EEF}|SecuTrack\\SecuTrack.csproj|solutionrelative:secutrack\\forms\\formevidencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "SecuTrack\\Forms\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormPrincipal.cs",
+              "RelativeToolTip": "SecuTrack\\Forms\\FormPrincipal.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwEsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:42:44.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormVulnerabilidad.cs",
+              "DocumentMoniker": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormVulnerabilidad.cs",
+              "RelativeDocumentMoniker": "SecuTrack\\Forms\\FormVulnerabilidad.cs",
+              "ToolTip": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormVulnerabilidad.cs",
+              "RelativeToolTip": "SecuTrack\\Forms\\FormVulnerabilidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:42:08.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormRegistroBase.cs",
+              "DocumentMoniker": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormRegistroBase.cs",
+              "RelativeDocumentMoniker": "SecuTrack\\Forms\\FormRegistroBase.cs",
+              "ToolTip": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormRegistroBase.cs",
+              "RelativeToolTip": "SecuTrack\\Forms\\FormRegistroBase.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:41:51.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormLeccionCierre.cs",
+              "DocumentMoniker": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormLeccionCierre.cs",
+              "RelativeDocumentMoniker": "SecuTrack\\Forms\\FormLeccionCierre.cs",
+              "ToolTip": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormLeccionCierre.cs",
+              "RelativeToolTip": "SecuTrack\\Forms\\FormLeccionCierre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:41:12.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormEvidencia.cs",
+              "DocumentMoniker": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormEvidencia.cs",
+              "RelativeDocumentMoniker": "SecuTrack\\Forms\\FormEvidencia.cs",
+              "ToolTip": "C:\\Users\\barack obama\\Downloads\\SecuTrack\\SecuTrack\\Forms\\FormEvidencia.cs",
+              "RelativeToolTip": "SecuTrack\\Forms\\FormEvidencia.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowB8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:39:40.544Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
